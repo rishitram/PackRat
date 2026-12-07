@@ -31,7 +31,7 @@ under their parent) and an `attachments/` folder that the transcript links into.
 
 It uses Socket Mode, so it runs on a laptop with no public URL or ngrok.
 
-## How it handles long jobs and files
+## Staying under Slack's limits
 
 - **The 3-second rule.** Slack retries any event or command not acknowledged within
   3 seconds. Handlers only validate input and `ack()`; the work goes to a
